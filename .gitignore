@@ -1,0 +1,5 @@
+*.exe
+*.log
+*.pdb
+*.ini
+.vs/
