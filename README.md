@@ -1,5 +1,17 @@
 # FengPet · 豆芽
 
+**© 2026 [jufeng121](https://github.com/jufeng121) · [Personal NC-SA 1.0](LICENSE) · 未经书面许可禁止商用**
+
+原创部分可免费用于非商业用途，允许学习、修改和免费分享。分发改版须保留署名、标明修改、公开完整对应源码并沿用相同许可。商业授权可通过本仓库联系作者。
+
+Non-commercial use only. Credit the author, identify changes and publish corresponding source under the same terms when sharing modifications.
+
+Windows 和 .NET Framework 及系统字体按各自许可使用，本许可不授予字体文件的再分发权。
+
+## [下载发行版](https://github.com/jufeng121/FengPet/releases/latest)
+
+选择 **FengPet.exe**。下载并运行 Windows 桌宠，单击摸头，按住拖动可移动位置。
+
 一只住在 Windows 桌面上的小黄鸭。走累了会打盹，摸摸头会冒爱心。
 
 ![豆芽散步、被摸头、吃饼干、被拎起和打盹](preview.png)
